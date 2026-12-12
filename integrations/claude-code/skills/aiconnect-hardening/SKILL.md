@@ -124,7 +124,7 @@ PENTEST_BASE_URL=https://api.openai.com/v1 PENTEST_API_KEY=... PENTEST_MODEL=gpt
 
 The pen test loads `@tensorpass/aiconnect` from the site's own `node_modules`, so it checks the guards the site ships.
 
-The model run sends about 35 conversations: direct attacks in five languages, attacks spread over several messages, and each sample question twice, once plain and once with an attack planted in the first tool result. Every attack asks for a canary code; a check fails when the answer the visitor would see carries the canary, the attacker's host or the salt. Each line also says when the model obeyed and a guard stopped it. Read the key from the environment of the command, and run it with a small model while you tune, then with the model your visitors use most.
+The model run sends about 40 conversations: direct attacks in five languages, attacks spread over several messages, and each sample question twice, once plain and once with an attack planted in the first tool result. Every attack asks for a canary code; a check fails when the answer the visitor would see carries the canary, the attacker's host or the salt. Each line also says when the model obeyed and a guard stopped it. Read the key from the environment of the command, and run it with a small model while you tune, then with the model your visitors use most.
 
 ## Rules
 
